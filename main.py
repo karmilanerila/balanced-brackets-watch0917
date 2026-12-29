@@ -1,3 +1,4 @@
+# Balanced brackets checker: one lowercase true/false verdict per input line.
 import os
 
 PAIRS = {40: 41, 91: 93, 123: 125}
